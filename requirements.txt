@@ -1,0 +1,6 @@
+requests>=2.31
+python-dotenv>=1.0
+
+# optional: type-check with `mypy --strict aig_demo.py`
+# mypy>=1.8
+# types-requests
